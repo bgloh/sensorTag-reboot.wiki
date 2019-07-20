@@ -1,3 +1,5 @@
 Welcome to the sensorTag-reboot wiki!
 
 [2650 SENSORTAG USER'S GUIDE ](http://processors.wiki.ti.com/index.php/CC2650_SensorTag_User's_Guide#Movement_Sensor)
+
+[CCS manual](http://software-dl.ti.com/ccs/esd/documents/users_guide/ccs_projectmanagement.html#Adding_or_linking_source_files_and_folders_to_project)
