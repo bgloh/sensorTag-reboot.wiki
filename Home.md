@@ -6,3 +6,5 @@ Welcome to the sensorTag-reboot wiki!
 
 
 [How to read data from MPU9250](https://longnight975551865.wordpress.com/2018/02/11/how-to-read-data-from-mpu9250/)
+
+[MPU9250 Register Map](https://www.invensense.com/wp-content/uploads/2015/02/RM-MPU-9250A-00-v1.6.pdf)
