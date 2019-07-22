@@ -1,18 +1,30 @@
-### Debugging with _System_printf( )_
+### Debugging with _System_printf()
+
+
+
+**In sensortag.c**
 ```C
-/***** Includes *****/
-/* XDCtools Header files */
+/**************************
+ * INCLUDES
+ */
+#include <string.h>
 #include <xdc/std.h>
+
 #include <xdc/runtime/System.h>
-
-/* BIOS Header files */
 #include <ti/sysbios/BIOS.h>
-#include <ti/sysbios/knl/Task.h>
-#include <ti/sysbios/knl/Semaphore.h>
-#include <ti/sysbios/knl/Event.h>
 #include <ti/sysbios/knl/Clock.h>
-
+#include <ti/sysbios/knl/Semaphore.h>
+#include <ti/sysbios/knl/Queue.h>
+...
+int count;
  
-System_printf("Display Task is created:%d .....\n", hLcd);
+System_printf("Display Task is created:%d .....\n", count++);
+```
+**In appBLE.cfg**
+```diff
++ var SysStd = xdc.useModule('xdc.runtime.SysStd');
+- System.SupportProxy = SysCallback; 
++ System.SupportProxy = SysStd; 
 
 ```
+
