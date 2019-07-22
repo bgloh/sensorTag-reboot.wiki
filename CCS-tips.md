@@ -28,3 +28,5 @@ System_printf("Display Task is created:%d .....\n", count++);
 
 ```
 
+### How to add a file to ccs project
+drag a file to a folder you want to add a file to and then link the file to the project.
