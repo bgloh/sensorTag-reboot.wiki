@@ -140,6 +140,7 @@ static void pwmTaskFunction(UArg arg0, UArg arg1)
 ```
 ### 2. make a necessary change in `main.c` file <br>
 ```C
+#include "pwmTask.h"
 int main()
 {
 ...
