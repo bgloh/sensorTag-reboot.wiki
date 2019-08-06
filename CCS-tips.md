@@ -7,14 +7,9 @@
 /**************************
  * INCLUDES
  */
-#include <string.h>
-#include <xdc/std.h>
 
 #include <xdc/runtime/System.h>
-#include <ti/sysbios/BIOS.h>
-#include <ti/sysbios/knl/Clock.h>
-#include <ti/sysbios/knl/Semaphore.h>
-#include <ti/sysbios/knl/Queue.h>
+
 ...
 int count;
  
