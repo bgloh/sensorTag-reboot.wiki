@@ -1,7 +1,7 @@
 ## CC2652RB Launchpad has BLE 5 support
 [Bluetooth Low Energy Scanning and Advertising](https://www.evernote.com/Home.action?_sourcePage=7cApKgApnBviMUD9T65RG_YvRLZ-1eYO3fqfqRu0fynRL_1nukNa4gH1t86pc1SP&__fp=TGmymOwbfb83yWPvuidLz-TPR6I9Jhx8&hpts=1566787503079&showSwitchService=true&usernameImmutable=false&login=&login=Sign+in&login=true&hptsh=64LIpByZnnUsJrY69WSP0Rb8CqU%3D#n=f8f71de2-defa-44dc-8714-b721dc30094f&s=s25&b=ab9f19d5-acbf-42b7-96bd-b54b6e59793f&ses=4&sh=1&sds=5&)
 
-[Bluetooth Low Energy 2M PHY](https://github.com/bgloh/sensorTag-reboot/blob/master/docs/pdfs/Bluetooth%20Low%20Energy%202M%20PHY.pdf)
+[Bluetooth Low Energy 2M PHY](https://www.evernote.com/Home.action?_sourcePage=7cApKgApnBviMUD9T65RG_YvRLZ-1eYO3fqfqRu0fynRL_1nukNa4gH1t86pc1SP&__fp=TGmymOwbfb83yWPvuidLz-TPR6I9Jhx8&hpts=1566787503079&showSwitchService=true&usernameImmutable=false&login=&login=Sign+in&login=true&hptsh=64LIpByZnnUsJrY69WSP0Rb8CqU%3D#n=b056fb39-8315-4b1c-854a-02b4e6b04b60&s=s25&b=ab9f19d5-acbf-42b7-96bd-b54b6e59793f&ses=4&sh=1&sds=5&)
 
 ### BLE 5 Long Range Support (Coded PHY) <br>
 We can use HCI_LE_SetPhyCmd() to change the connection PHY to a LE Coded PHY. These PHYs increase the range of the BLE connection.
