@@ -1,5 +1,6 @@
 ## CC2652RB Launchpad has BLE 5 support
 
+[Bluetooth Low Energy 2M PHY](https://github.com/bgloh/sensorTag-reboot/blob/master/docs/pdfs/Bluetooth%20Low%20Energy%202M%20PHY.pdf)
 
 ### BLE 5 Long Range Support (Coded PHY) <br>
 We can use HCI_LE_SetPhyCmd() to change the connection PHY to a LE Coded PHY. These PHYs increase the range of the BLE connection.
