@@ -17,10 +17,12 @@ System_printf("Display Task is created:%d .....\n", count++);
 ```
 **In appBLE.cfg**
 ```diff
-+ var SysStd = xdc.useModule('xdc.runtime.SysStd');
-- System.SupportProxy = SysCallback; 
-+ System.SupportProxy = SysStd; 
+/* In order to use System_prinf */
 
++ var SysStd = xdc.useModule('xdc.runtime.SysStd');
++ var System = xdc.useModule('xdc.runtime.System');
++ System.SupportProxy = SysStd; 
+- System.SupportProxy = SysCallback; 
 ```
 
 ### How to add a file to ccs project
